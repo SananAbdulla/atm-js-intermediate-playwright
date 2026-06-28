@@ -1,0 +1,22 @@
+{
+  "name": "atm-int",
+  "version": "1.0.0",
+  "description": "Automated Testing Mentoring with JS: Intermediate",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report"
+  },
+  "license": "EPAM Systems",
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.51.1",
+    "@types/node": "^22.13.10",
+    "dotenv": "^16.4.7",
+    "typescript": "^5.8.3"
+  }
+}
